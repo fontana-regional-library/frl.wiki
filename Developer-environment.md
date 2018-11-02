@@ -1,4 +1,4 @@
-Welcome to the frl wiki!
+
 
 
 ## What apps and extensions that we currently use need to be installed?
